@@ -1,0 +1,18 @@
+# Build output (ball.exe goes in a GitHub Release instead)
+*.exe
+*.o
+*.obj
+
+# Personal save file
+dxball_save.dat
+
+# Old backups and leftover files
+backup_original/
+tasks_fixed.json
+.vscode/tasks_fixed.json
+*.tmp
+
+# OS / editor clutter
+Thumbs.db
+desktop.ini
+.DS_Store
